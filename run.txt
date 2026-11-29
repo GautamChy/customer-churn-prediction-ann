@@ -1,0 +1,33 @@
+
+NOTE: The conda environment of this project is deep_learning(3.10.18)
+
+CUSTOMER CHURN PROJECT - PYTHON ENVIRONMENT SETUP INSIDE app.py FILE
+
+Run these commands one by one in the VS Code terminal.
+
+STEP 1: Create Python 3.12 environment
+conda create -n churn python=3.10 -y
+
+STEP 2: Activate environment
+conda activate churn
+
+STEP 3: Upgrade pip
+python -m pip install --upgrade pip
+
+STEP 4: Install TensorFlow for Intel-based macOS
+python -m pip install tensorflow==2.16.2
+
+STEP 5: Install other required libraries
+python -m pip install streamlit numpy pandas scikit-learn
+
+STEP 6: Verify TensorFlow installation
+python -c “import tensorflow as tf; print(‘TensorFlow Version:’, tf.version)”
+
+STEP 7: Verify other libraries
+python -c “import streamlit, numpy, pandas, sklearn; print(‘All libraries installed successfully!’)”
+
+STEM 8: Activate environment
+conda activate churn
+
+STEP 9: Run your Streamlit application
+streamlit run app.py

@@ -1,0 +1,37 @@
+
+Churn Modeling means predicting which customers might leave or stop being customers.
+
+1. Example
+Imagine you work for a telecom company like Vodafone.
+
+You have 10,000 customers. Some customers may:
+- Stop using their mobile network.
+- Cancel their subscriptions.
+- Switch to another telecom provider.
+Churn modeling helps the company identify customers who are likely to leave before they actually do.
+
+NOTE: "This customer is not likely to churn" means that the customer is unlikely to leave the company or stop using its services.
+Tenure == It means the length of time a customer has been associated with a company or has been using its services.
+Number of Products = How many banking products a customer uses.
+      Bank products might include:
+        - Savings account
+        - Credit card
+        - Current account
+        - Investment or loan products
+
+.................................
+Project 1: TensorFlow
+ customer churn prediction project.
+- Data preprocessing
+- StandardScaler
+- ANN architecture
+- Model training
+- EarlyStopping
+- Model evaluation
+THIS IS FOR TensorFlow.ipynb
+conda activate deep_learning
+python -m pip install ipykernel
+python -m pip install pandas numpy scikit-learn matplotlib seaborn tensorflow
+python -m ipykernel install --user --name deep_learning --display-name "Python (deep_learning)"
+.........................................
+

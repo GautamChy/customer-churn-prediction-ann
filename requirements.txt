@@ -1,0 +1,8 @@
+pandas
+scikit-learn
+pickle
+numpy
+matplotlib
+streamlit
+tensorflow
+scikeras
